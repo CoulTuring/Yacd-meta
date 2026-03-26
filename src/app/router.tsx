@@ -18,18 +18,19 @@ const ConfigPage = lazy(() => import('../pages/ConfigPage'));
 const LogsPage = lazy(() => import('../pages/LogsPage'));
 const ProxiesPage = lazy(() => import('../pages/ProxiesPage'));
 const RulesPage = lazy(() => import('../pages/RulesPage'));
+const CustomRulesPage = lazy(() => import('../pages/CustomRulesPage'));
 const AboutPage = lazy(() => import('../pages/AboutPage'));
 const BackendPage = lazy(() => import('../pages/BackendPage'));
 const StyleGuidePage = lazy(() => import('../pages/StyleGuidePage'));
 
 const routes = [
-  { path: '/', element: <Navigate to="/proxies" replace /> },
-  { path: '/home', element: <HomePage /> },
+  { path: '/', element: <HomePage /> },
   { path: '/connections', element: <ConnectionsPage /> },
   { path: '/configs', element: <ConfigPage /> },
   { path: '/logs', element: <LogsPage /> },
   { path: '/proxies', element: <ProxiesPage /> },
   { path: '/rules', element: <RulesPage /> },
+  { path: '/custom-rules', element: <CustomRulesPage /> },
   { path: '/about', element: <AboutPage /> },
   process.env.NODE_ENV === 'development' ? { path: '/style', element: <StyleGuidePage /> } : false,
 ].filter(Boolean) as RouteObject[];
