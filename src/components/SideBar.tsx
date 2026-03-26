@@ -3,7 +3,7 @@ import cx from 'clsx';
 import * as React from 'react';
 import { Info } from 'react-feather';
 import { useTranslation } from 'react-i18next';
-import { FcAreaChart, FcDocument, FcGlobe, FcLink, FcRuler, FcSettings } from 'react-icons/fc';
+import { FcAreaChart, FcDocument, FcEditImage, FcGlobe, FcLink, FcRuler, FcSettings } from 'react-icons/fc';
 import { useQuery } from 'react-query';
 import { Link, useLocation } from 'react-router-dom';
 
@@ -21,6 +21,7 @@ const icons = {
   activity: FcAreaChart,
   globe: FcGlobe,
   command: FcRuler,
+  'custom-rules': FcEditImage,
   file: FcDocument,
   settings: FcSettings,
   link: FcLink,
@@ -64,6 +65,11 @@ const pages = [
     to: '/rules',
     iconId: 'command',
     labelText: 'Rules',
+  },
+  {
+    to: '/custom-rules',
+    iconId: 'custom-rules',
+    labelText: 'Custom Rules',
   },
   {
     to: '/connections',
